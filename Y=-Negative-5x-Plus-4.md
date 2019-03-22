@@ -1,3 +1,5 @@
+Use Machine Language for this example:
+
 01000	#inputs into 0  
 05000	#sends 0 to MQ  
 -21000	#sends 0 to AC  
