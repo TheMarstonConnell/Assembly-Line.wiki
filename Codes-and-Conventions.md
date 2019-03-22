@@ -1,7 +1,7 @@
 A full list of all op-codes can always be found in the editor under 'File' -> 'Help'.
 ### Conventions
-Literals can be defined as just the number or, to increase compatibility with the inspiring editor, numbers preceded by '='.
-Comments are defined by, a whole line or after a line of code, being preceded with a '#'.
+Literals can be defined as just the number or, to increase compatibility with the inspiring editor, numbers preceded by '='.\
+Comments are defined by, a whole line or after a line of code, being preceded with a '#'.\
 Docs conventions: adr=address co(adr 45) = contents of address 45.
 ### Codes
 McnCode	AsmCode	Example	Description
