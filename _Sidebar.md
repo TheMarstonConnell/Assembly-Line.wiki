@@ -1,7 +1,7 @@
 Wiki:
 * [Home](https://github.com/TheMarstonConnell/Assembly-Line/wiki/)  
 * [Your First Program](https://github.com/TheMarstonConnell/Assembly-Line/wiki/Your-First-Program)  
-* [Codes and Conventions](https://github.com/TheMarstonConnell/Assembly-Line/Codes-and-Conventions)  
+* [Codes and Conventions](https://github.com/TheMarstonConnell/Assembly-Line/wiki/Codes-and-Conventions)  
 
 ***
 
