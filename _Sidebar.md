@@ -2,6 +2,7 @@
 * [Home](https://github.com/TheMarstonConnell/Assembly-Line/wiki/)  
 * [Your First Program](https://github.com/TheMarstonConnell/Assembly-Line/wiki/Your-First-Program)  
 * [Codes and Conventions](https://github.com/TheMarstonConnell/Assembly-Line/wiki/Codes-and-Conventions)  
+* [Settings and Menu](https://github.com/TheMarstonConnell/Assembly-Line/wiki/Settings-&-Menu)  
 
 ***
 
